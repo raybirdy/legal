@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TattooLog — 고객 지원 / Support</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg:        #0e0e0e;
+      --surface:   #1a1a1a;
+      --border:    #2e2e2e;
+      --accent:    #c8a96e;
+      --text:      #e0e0e0;
+      --muted:     #888;
+      --link:      #b08d57;
+      --radius:    8px;
+      --max-width: 740px;
+    }
+
+    html {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+                   Arial, "Noto Sans KR", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    header {
+      text-align: center;
+      padding: 48px 0 40px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+
+    header .logo-text {
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+
+    header h1 {
+      font-size: 1.1rem;
+      font-weight: 400;
+      color: var(--muted);
+      margin-top: 8px;
+      letter-spacing: 0.04em;
+    }
+
+    header .meta {
+      margin-top: 16px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .lang-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 56px 0 40px;
+    }
+
+    .lang-divider span {
+      white-space: nowrap;
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .lang-divider::before,
+    .lang-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    section {
+      margin-bottom: 36px;
+    }
+
+    h2 {
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 10px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--accent);
+    }
+
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 16px;
+    }
+
+    .callout p {
+      margin-bottom: 0;
+    }
+
+    .faq dt {
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 14px;
+      margin-bottom: 4px;
+    }
+
+    .faq dd {
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--muted);
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 24px 16px 60px;
+      }
+
+      header {
+        padding: 32px 0 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-text">TattooLog</div>
+    <h1>고객 지원 &amp; Support</h1>
+    <div class="meta">
+      최종 수정 / Last Updated: 2026-04-16
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════ KOREAN ══ -->
+
+  <div class="lang-divider"><span>한국어</span></div>
+
+  <section>
+    <div class="callout">
+      <p>TattooLog을 이용해 주셔서 감사합니다. 아래 이메일로 문의 주시면 <strong>영업일 기준 2~3일 내</strong>로 답변드립니다.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>연락처</h2>
+    <p>
+      이메일: <a href="mailto:ray319348@gmail.com">ray319348@gmail.com</a><br />
+      개발자: TattooLog (1인 개발)
+    </p>
+    <p>문의 시 아래 정보를 함께 보내 주시면 더 빠르게 도와드릴 수 있습니다.</p>
+    <ul>
+      <li>앱 버전 (설정 &gt; 정보에서 확인)</li>
+      <li>기기 모델 및 OS 버전 (예: iPhone 15 Pro / iOS 18.1)</li>
+      <li>문제가 발생한 상황에 대한 간단한 설명</li>
+      <li>가능하다면 스크린샷 또는 화면 녹화</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>자주 묻는 질문</h2>
+    <dl class="faq">
+      <dt>데이터 백업은 어떻게 하나요?</dt>
+      <dd>설정 &gt; 데이터 내보내기에서 모든 타투 기록과 사진을 ZIP 파일로 내보낼 수 있습니다. TattooLog은 서버가 없으므로 <strong>앱을 삭제하면 데이터가 영구 삭제</strong>됩니다. 기기 변경 전 반드시 백업하세요.</dd>
+
+      <dt>앱을 삭제했는데 기록을 복구할 수 있나요?</dt>
+      <dd>죄송합니다. 데이터는 기기에만 저장되므로 앱 삭제 후에는 복구할 수 없습니다. 정기적인 백업을 권장합니다.</dd>
+
+      <dt>사진과 개인정보가 외부로 전송되나요?</dt>
+      <dd>아니요. 사진과 타투 기록은 기기에만 저장되며 서버로 전송되지 않습니다. 자세한 내용은 <a href="privacy-policy.html">개인정보 처리방침</a>을 참고해 주세요.</dd>
+
+      <dt>광고를 제거할 수 있나요?</dt>
+      <dd>현재 TattooLog은 일부 화면에만 배너 광고를 표시합니다. 타투 상세, 바디맵, 힐링 상세 등 사진 중심 화면에는 광고가 없습니다. 향후 광고 제거 옵션을 검토 중입니다.</dd>
+
+      <dt>계정이 없는데 어떻게 기기를 변경하나요?</dt>
+      <dd>설정 &gt; 데이터 내보내기로 ZIP 파일을 저장한 뒤 새 기기에서 가져오기를 사용하세요. (가져오기 기능은 v1.1에서 제공될 예정입니다.)</dd>
+
+      <dt>버그를 발견했어요.</dt>
+      <dd>위 이메일로 버그 내용과 재현 방법을 보내 주세요. 가능하면 스크린샷도 함께 첨부 부탁드립니다.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>관련 링크</h2>
+    <ul>
+      <li><a href="privacy-policy.html">개인정보 처리방침</a></li>
+    </ul>
+  </section>
+
+  <!-- ══════════════════════════════════════════ ENGLISH ══ -->
+
+  <div class="lang-divider"><span>English</span></div>
+
+  <section>
+    <div class="callout">
+      <p>Thank you for using TattooLog. Reach out via the email below and we will respond within <strong>2–3 business days</strong>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>
+      Email: <a href="mailto:ray319348@gmail.com">ray319348@gmail.com</a><br />
+      Developer: TattooLog (solo indie)
+    </p>
+    <p>Please include the following when you contact us so we can help faster:</p>
+    <ul>
+      <li>App version (Settings &gt; About)</li>
+      <li>Device model and OS version (e.g. iPhone 15 Pro / iOS 18.1)</li>
+      <li>A short description of what happened</li>
+      <li>Screenshot or screen recording, if possible</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Frequently Asked Questions</h2>
+    <dl class="faq">
+      <dt>How do I back up my data?</dt>
+      <dd>Go to Settings &gt; Export Data to save all tattoo records and photos as a ZIP file. TattooLog has no server, so <strong>uninstalling the app permanently deletes your data</strong>. Always back up before changing devices.</dd>
+
+      <dt>I uninstalled the app. Can I recover my records?</dt>
+      <dd>Unfortunately, no. Data is stored only on your device and cannot be recovered after uninstall. Regular backups are strongly recommended.</dd>
+
+      <dt>Are my photos and personal data sent anywhere?</dt>
+      <dd>No. Photos and tattoo records stay on your device and are never transmitted to a server. See our <a href="privacy-policy.html">Privacy Policy</a> for details.</dd>
+
+      <dt>Can I remove ads?</dt>
+      <dd>TattooLog currently shows banner ads on select screens only. Photo-heavy screens (tattoo detail, body map, healing detail) have no ads. An ad-removal option is under consideration for a future update.</dd>
+
+      <dt>There's no account. How do I move to a new device?</dt>
+      <dd>Use Settings &gt; Export Data to save a ZIP file, then import it on the new device. (Import will be available in v1.1.)</dd>
+
+      <dt>I found a bug.</dt>
+      <dd>Please email the address above with a description and steps to reproduce. Screenshots are very helpful.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Related</h2>
+    <ul>
+      <li><a href="privacy-policy.html">Privacy Policy</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 TattooLog. All rights reserved.</p>
+    <p style="margin-top:8px;">
+      <a href="mailto:ray319348@gmail.com">ray319348@gmail.com</a>
+    </p>
+  </footer>
+
+</body>
+</html>
