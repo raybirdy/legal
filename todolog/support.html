@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todolog — 고객 지원 / Support</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0e0e0e; --surface: #1a1a1a; --border: #2e2e2e;
+      --accent: #8fc7ff; --text: #e0e0e0; --muted: #888; --link: #9dcfff;
+      --radius: 8px; --max-width: 760px;
+    }
+    html {
+      background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Noto Sans KR", sans-serif;
+      font-size: 16px; line-height: 1.7; -webkit-text-size-adjust: 100%;
+    }
+    body { max-width: var(--max-width); margin: 0 auto; padding: 40px 20px 80px; }
+    header { text-align: center; padding: 48px 0 40px; border-bottom: 1px solid var(--border); margin-bottom: 40px; }
+    header .logo-text { font-size: 1.6rem; font-weight: 700; letter-spacing: 0.12em; color: var(--accent); text-transform: uppercase; }
+    header h1 { font-size: 1.1rem; font-weight: 400; color: var(--muted); margin-top: 8px; letter-spacing: 0.04em; }
+    header .meta { margin-top: 16px; font-size: 0.82rem; color: var(--muted); }
+    .lang-divider { display: flex; align-items: center; gap: 12px; margin: 56px 0 40px; }
+    .lang-divider span { white-space: nowrap; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+    .lang-divider::before, .lang-divider::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+    section { margin-bottom: 36px; }
+    h2 { font-size: 1rem; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); text-transform: uppercase; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    p { color: var(--text); margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    li { margin-bottom: 6px; color: var(--text); }
+    a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+    .callout { background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 16px 20px; margin-bottom: 16px; }
+    .callout p { margin-bottom: 0; }
+    .faq dt { font-weight: 600; color: var(--accent); margin-top: 14px; margin-bottom: 4px; }
+    .faq dd { color: var(--text); margin-bottom: 10px; }
+    footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border); text-align: center; font-size: 0.82rem; color: var(--muted); }
+    footer a { color: var(--muted); }
+    @media (max-width: 480px) { body { padding: 24px 16px 60px; } header { padding: 32px 0 28px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-text">Todolog</div>
+    <h1>고객 지원 &amp; Support</h1>
+    <div class="meta">최종 수정 / Last Updated: 2026-04-30</div>
+  </header>
+
+  <div class="lang-divider"><span>한국어</span></div>
+
+  <section>
+    <div class="callout">
+      <p>Todolog 이용 중 문제가 있거나 도움이 필요하면 아래 이메일로 문의해 주세요. 보통 <strong>영업일 기준 2~3일 내</strong> 답변드립니다.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>연락처</h2>
+    <p>
+      이메일: <a href="mailto:ray319348@gmail.com">ray319348@gmail.com</a><br />
+      개발자: Todolog
+    </p>
+    <p>문의 시 아래 정보를 함께 보내 주시면 더 빠르게 확인할 수 있습니다.</p>
+    <ul>
+      <li>앱 버전 및 빌드 번호</li>
+      <li>플랫폼과 OS 버전 (예: macOS 15.4, iOS 18.4, Android 15)</li>
+      <li>문제가 발생한 화면과 재현 순서</li>
+      <li>백업/동기화 또는 Google Calendar 연동 사용 여부</li>
+      <li>가능하다면 스크린샷 또는 화면 녹화</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>자주 묻는 질문</h2>
+    <dl class="faq">
+      <dt>내 할 일 데이터는 어디에 저장되나요?</dt>
+      <dd>기본적으로 기기 안의 앱 저장소에 저장됩니다. 백업이나 동기화를 켠 경우에는 사용자가 선택한 위치 또는 클라우드 파일 제공자에 데이터 파일이 저장될 수 있습니다.</dd>
+
+      <dt>기기를 바꾸기 전에 무엇을 해야 하나요?</dt>
+      <dd>설정에서 백업 또는 동기화 상태를 확인하고 최신 데이터가 저장되었는지 확인하세요. 별도 백업 파일을 만들었다면 안전한 위치에 보관하세요.</dd>
+
+      <dt>Google Calendar 연동을 끄고 싶어요.</dt>
+      <dd>앱의 연동 설정에서 Google Calendar 연결을 해제하고, 필요한 경우 Google 계정 보안 설정에서 Todolog의 접근 권한을 삭제하세요.</dd>
+
+      <dt>알림이나 위젯이 보이지 않아요.</dt>
+      <dd>시스템 설정에서 Todolog 알림 권한과 위젯 권한을 확인하세요. macOS와 iOS에서는 집중 모드, 알림 요약, 잠금 화면 설정도 영향을 줄 수 있습니다.</dd>
+
+      <dt>광고와 개인정보 설정은 어디서 관리하나요?</dt>
+      <dd>광고 개인화, 추적 허용, 광고 식별자 관련 설정은 iOS, macOS, Android의 시스템 개인정보 설정에서 관리할 수 있습니다.</dd>
+
+      <dt>데이터를 삭제하려면 어떻게 하나요?</dt>
+      <dd>앱 안에서 개별 기록을 삭제할 수 있고, 앱 삭제 시 기기 내 앱 데이터가 삭제됩니다. 사용자가 따로 저장한 백업 파일은 해당 저장 위치에서 직접 삭제해야 합니다.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>관련 링크</h2>
+    <ul>
+      <li><a href="privacy-policy.html">개인정보 처리방침</a></li>
+    </ul>
+  </section>
+
+  <div class="lang-divider"><span>English</span></div>
+
+  <section>
+    <div class="callout">
+      <p>If you need help with Todolog, contact us by email. We usually respond within <strong>2-3 business days</strong>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>
+      Email: <a href="mailto:ray319348@gmail.com">ray319348@gmail.com</a><br />
+      Developer: Todolog
+    </p>
+    <p>Please include the following information when possible:</p>
+    <ul>
+      <li>App version and build number</li>
+      <li>Platform and OS version, such as macOS 15.4, iOS 18.4, or Android 15</li>
+      <li>The screen where the issue happened and steps to reproduce it</li>
+      <li>Whether backup, sync, or Google Calendar integration is enabled</li>
+      <li>Screenshots or a screen recording, if available</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Frequently Asked Questions</h2>
+    <dl class="faq">
+      <dt>Where is my task data stored?</dt>
+      <dd>By default, your data is stored in the app's local storage on your device. If backup or sync is enabled, data files may also be stored in the location or cloud file provider you choose.</dd>
+
+      <dt>What should I do before switching devices?</dt>
+      <dd>Check your backup or sync status in Settings and confirm that your latest data is saved. If you created a separate backup file, keep it in a safe location.</dd>
+
+      <dt>How do I disconnect Google Calendar?</dt>
+      <dd>Turn off Google Calendar integration in the app settings and, if needed, remove Todolog's access from your Google account security settings.</dd>
+
+      <dt>Notifications or widgets are not appearing.</dt>
+      <dd>Check Todolog's notification and widget permissions in system settings. On macOS and iOS, Focus mode, notification summaries, and lock screen settings may also affect delivery.</dd>
+
+      <dt>Where can I manage ads and privacy settings?</dt>
+      <dd>Advertising personalization, tracking permission, and advertising identifier settings can be managed in the privacy settings of iOS, macOS, or Android.</dd>
+
+      <dt>How do I delete my data?</dt>
+      <dd>You can delete individual records in the app. Deleting the app removes app data stored on your device. Backup files saved separately must be deleted by you from the selected storage location.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Related Links</h2>
+    <ul>
+      <li><a href="privacy-policy.html">Privacy Policy</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Todolog. All rights reserved. · <a href="privacy-policy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
